@@ -1,0 +1,47 @@
+@import "../node_modules/bootstrap/scss/functions";
+$primary: #002B79;
+$secondary: #084CE3;
+$warning: #F9B235;
+$danger: #F46938;
+$sucess: #4EB778;
+$grey: #6c757d;
+$lightGrey: #aebecd;
+
+.text-grey {
+  color: $grey;
+}
+
+.text-lightGrey {
+  color: $lightGrey;
+}
+
+.form-control {
+  color: $grey;
+}
+
+$border-radius-0: 0rem;
+$border-radius-1: 0.2rem;
+$border-radius-2: 0.4rem;
+$border-radius-3: 0.6rem;
+$border-radius-4: 0.8rem;
+$border-radius-5: 1rem;
+
+$h1-font-size: 10rem;
+$h2-font-size: 8rem;
+$h3-font-size: 6rem;
+$h4-font-size: 3.5rem;
+$h5-font-size: 2rem;
+$h6-font-size: 1rem;
+
+$accordion-padding-y: 0;
+$accordion-padding-x:  0;
+$accordion-border-color: $primary;
+$accordion-button-active-bg: none;
+$accordion-button-focus-border-color: none;
+$accordion-button-focus-box-shadow: none;
+
+@import "../node_modules/bootstrap/scss/variables";
+
+
+@import "../node_modules/bootstrap-icons/font/bootstrap-icons.min.css";
+@import "../node_modules/bootstrap/scss/bootstrap";
